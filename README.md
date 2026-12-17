@@ -2,7 +2,7 @@
 
 A deep learning project that recognizes and classifies objects by color — **blue**, **yellow**, and **purple** — as a step toward automated object sorting. A custom Convolutional Neural Network (CNN) is trained from scratch with TensorFlow/Keras, without using any pre-trained model.
 
-> **Course:** Deep Learning (AIC-401) — Assignment 1 · BS(AI)-6A · Bahria University, Karachi Campus
+> **Course:** Deep Learning · BS(AI)-6A · Bahria University, Karachi Campus
 
 ## Highlights
 
